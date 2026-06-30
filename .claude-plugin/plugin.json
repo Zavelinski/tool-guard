@@ -1,0 +1,10 @@
+{
+  "name": "tool-guard",
+  "version": "0.1.0",
+  "description": "Validate tool-call arguments before executing and verify tool output before acting on it: cuts the tool-misuse failures that dominate agent breakage.",
+  "author": { "name": "Gabriel Zavelinski" },
+  "homepage": "https://github.com/Zavelinski/tool-guard",
+  "repository": "https://github.com/Zavelinski/tool-guard",
+  "license": "MIT",
+  "keywords": ["claude-code","claude-code-skill","claude-code-plugin","claude","anthropic","ai-agents","tool-use","reliability","verification","skill"]
+}

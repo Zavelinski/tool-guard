@@ -1,0 +1,16 @@
+{
+  "name": "tool-guard",
+  "owner": { "name": "Gabriel Zavelinski" },
+  "metadata": { "description": "Marketplace hosting the tool-guard plugin." },
+  "plugins": [
+    {
+      "name": "tool-guard",
+      "description": "Validate tool-call arguments before executing and verify tool output before acting on it: cuts the tool-misuse failures that dominate agent breakage.",
+      "version": "0.1.0",
+      "author": { "name": "Gabriel Zavelinski" },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Zavelinski/tool-guard"
+    }
+  ]
+}
